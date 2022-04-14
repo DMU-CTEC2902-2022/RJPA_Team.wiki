@@ -15,3 +15,6 @@ In this week I create another Github because my previous Github was not working.
 
 11/04/2022:
 I create some diagrams to help developer to understand the idea of how to design and code our college project. I create a wiki page called System Design by Aqeel Ahmed and uploaded the pics of diagram there and also put some details in to understand it.
+
+14/04/2022:
+I just edit some of the information in system design page. I completed my part and I get no response from developers. 
